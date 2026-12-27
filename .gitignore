@@ -1,0 +1,12 @@
+/backup/
+/build/
+/Restore.cmd
+/src/restore.ps1
+*.reg
+*.log
+*.zip
+*.obj
+*.pdb
+*.ilk
+*.exe
+*.lnk
